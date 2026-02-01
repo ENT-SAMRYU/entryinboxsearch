@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "엔트리 나의 보관함 검색",
+  "version": "1.0",
+  "description": "엔트리의 작품 만들기 페이지에서 나의 보관함 내 검색이 가능하게 만들어주는 확장 프로그램입니다.",
+  "permissions": [],
+  "icons": {
+  "16": "icon16.png",
+  "48": "icon48.png",
+  "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://playentry.org/ws/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
